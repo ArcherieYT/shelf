@@ -1,0 +1,24 @@
+[package]
+name = "shelf"
+version = "1.0.0"
+edition = "2021"
+autobins = false
+
+[[bin]]
+name = "shelf"
+path = "src/main_new.rs"
+
+[build-dependencies]
+tauri-build = { version = "2", features = [] }
+
+[dependencies]
+base64 = "0.22"
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+tauri = { version = "2", features = ["protocol-asset", "devtools"] }
+uuid = { version = "1", features = ["v4"] }
+walkdir = "2"
+zip = "2"
+unrar = "0.5.8"
+rfd = "0.15"
+

@@ -1,0 +1,41 @@
+{
+  "$schema": "https://schema.tauri.app/config/2",
+  "productName": "Shelf",
+  "version": "1.0.0",
+  "identifier": "app.shelf.reader",
+  "build": {
+    "frontendDist": "../src"
+  },
+  "app": {
+    "withGlobalTauri": true,
+    "windows": [{
+      "label": "main",
+      "title": "Shelf",
+      "width": 1360,
+      "height": 860,
+      "minWidth": 920,
+      "minHeight": 600,
+      "resizable": true,
+      "decorations": false,
+      "zoomHotkeysEnabled": true,
+      "transparent": false,
+      "visible": true,
+      "backgroundColor": "#050506"
+    }],
+    "security": {
+      "csp": null,
+      "assetProtocol": { "enable": true, "scope": ["**"] }
+    }
+  },
+  "bundle": {
+    "active": true,
+    "targets": ["nsis"],
+    "icon": ["../build/icon.png"],
+    "windows": { "nsis": {
+      "installMode": "currentUser",
+      "displayLanguageSelector": false,
+      "startMenuFolder": "Shelf",
+      "installerHooks": "installer-hooks.nsh"
+    } }
+  }
+}

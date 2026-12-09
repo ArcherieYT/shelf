@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Shelf</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="chrome" data-tauri-drag-region>
+  <div id="titlebar">
+    <button id="modeBtn" class="mode-btn" type="button"></button>
+    <div id="tabs"></div>
+    <div class="window-controls">
+      <button id="themeBtn" type="button" title="Switch theme"></button>
+      <button id="minBtn" type="button" title="Minimize">—</button>
+      <button id="maxBtn" type="button" title="Maximize">□</button>
+      <button id="closeBtn" type="button" title="Close">×</button>
+    </div>
+  </div>
+</div>
+<main id="panes"><div id="home" class="pane"></div></main>
+<div id="toasts"></div>
+<div id="dropveil"><div>Drop EPUB or PDF files to add them to your library</div></div>
+<script src="tauri.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
